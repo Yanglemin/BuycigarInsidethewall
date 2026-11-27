@@ -50,11 +50,11 @@
 ### 教程参考
 
 1. B 站搜索：`BV1L4ZAByEhm` 及更新版 `BV1YRPuz3EBr`
-2. 某宝 App Store 美刀卡：渔云
+2. 某宝 App Store 美刀卡
 
 ### 梯子链接
 
-<https://cloudfisher.top/web/#/login?code=DYIeb1Gr>
+渔云<https://cloudfisher.top/web/#/login?code=DYIeb1Gr>
 
 ## 四、免责声明
 
